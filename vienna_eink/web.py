@@ -53,7 +53,7 @@ def create_app(state: AppState) -> Flask:
         image_html = (
             f"<img src='/image.png?v={img_version}' alt='eInk Render'/>"
             if has_image
-            else "<div class='muted'>No image rendered yet.</div>"
+            else "<div class='muted'>Noch keine Daten erhalten.</div>"
         )
 
         return f"""<!doctype html>
@@ -83,11 +83,11 @@ def create_app(state: AppState) -> Flask:
 </head>
 <body>
   <div class='top'>
-    <h1>Vienna Departures</h1>
-    <div class='muted'>Last update: {updated_at}</div>
+    <h1>Abfahrtszeiten</h1>
+    <div class='muted'>Letztes Update: {updated_at}</div>
   </div>
   {err_html}
-  <p class='muted'>This page and the eInk screen are rendered from the same data.</p>
+  <p class='muted'>Diese Webseite und die eInk Anzeige bekommenm die selber Datebn.</p>
   {image_html}
   {rows_html}
 </body>

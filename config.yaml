@@ -12,9 +12,9 @@ stops:
     title: "Svetelskystraße"
     lines:
       - name: "11"
-        towards: "Otto-Probst-Platz"
+      #  towards: "Otto-Probst-Platz"
       - name: "71"
-        towards: "Schottenring U"
+      #  towards: "Schottenring U"
   - stop_id: 3412
     title: "Bhf. Kaiserebersdorf S"
     lines: []

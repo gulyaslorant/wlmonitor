@@ -191,7 +191,7 @@ def render_dashboard(cfg: AppConfig, snapshot: Snapshot) -> Image.Image:
     padding = 18
     y = padding
 
-    draw.text((padding, y), "Vienna Departures", font=font_title, fill=0)
+    draw.text((padding, y), "Abfahrtszeiten", font=font_title, fill=0)
     ts_bbox = draw.textbbox((0, 0), now_str, font=font_small)
     ts_w = ts_bbox[2] - ts_bbox[0]
     draw.text((w - padding - ts_w, y + 10), now_str, font=font_small, fill=0)
