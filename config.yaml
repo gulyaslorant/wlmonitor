@@ -1,0 +1,37 @@
+refresh_seconds: 30
+bind_host: 0.0.0.0
+bind_port: 8000
+
+display:
+  width: 800
+  height: 600
+  rotation_degrees: 0
+
+stops:
+  - stop_id: 2312
+    title: "Svetelskystraße"
+    lines:
+      - name: "11"
+        towards: "Otto-Probst-Platz"
+      - name: "71"
+        towards: "Schottenring U"
+  - stop_id: 3412
+    title: "Bhf. Kaiserebersdorf S"
+    lines: []
+  - stop_id: 3971
+    title: "Sängergasse"
+    lines:
+      - name: "73B"
+        towards: "Bhf. Kaiserebersdorf S"
+
+oebb:
+  stations:
+    - eva_id: 1191103
+      title: "Kaiserebersdorf (Wien)"
+      product_prefixes:
+        - "S"
+
+eink:
+  enabled: false
+  driver: "waveshare"
+  model: "epd7in5_V2"
